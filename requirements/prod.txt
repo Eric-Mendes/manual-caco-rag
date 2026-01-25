@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-community
+langchain-classic
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+flashrank
+# Se for usar Ollama local, não precisa de lib extra além dessas
